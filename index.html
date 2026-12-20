@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="rating" content="adult">
+  <meta name="theme-color" content="#1d1a17">
+  <meta name="description" content="GoodBoyWriter's own archive of script offers posted on r/GoneWildAudio, with tags, the summaries from my posts and links to every fill.">
+  <title>GoodBoyWriter · Script Archive</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#archive">Skip to the script table</a>
+
+  <header class="site-header" id="top">
+    <div class="topbar container">
+      <a class="brand" href="#top" aria-label="GoodBoyWriter script archive, back to top">
+        <span class="brand__mark" aria-hidden="true">GBW</span>
+        <span class="brand__text">
+          <span class="brand__name">GoodBoyWriter</span>
+          <span class="brand__sub">Scripts &amp; fills</span>
+        </span>
+      </a>
+      <div class="topbar__right">
+        <span class="age-badge" title="Adults only">18+</span>
+      </div>
+    </div>
+
+    <div class="hero container">
+      <div class="hero__copy">
+        <p class="eyebrow eyebrow--light"><span>r/GoneWildAudio</span><span class="eyebrow__rule" aria-hidden="true"></span><span>Script offers</span></p>
+        <h1 class="hero__title">
+          <span class="hero__name">GoodBoyWriter</span>
+          <em>Scripts</em>
+        </h1>
+        <p class="hero__lead">Hey, I'm GoodBoyWriter. This is my own archive of every script offer I've posted on r/GoneWildAudio. Open a title to read my post and the full script, check the tags, and see who filled it.</p>
+        <p class="hero__stats">
+          <span><strong data-stat="scripts">67</strong> script offers</span>
+          <span><strong data-stat="filled">33</strong> filled</span>
+          <span><strong data-stat="fills">85</strong> fills</span>
+        </p>
+        <div class="hero__actions">
+          <a class="button button--light" href="#archive">Browse my scripts <span aria-hidden="true">↓</span></a>
+          <a class="button button--ghost" href="https://www.reddit.com/user/GoodBoyWriter/submitted/" target="_blank" rel="noopener noreferrer">My Reddit profile <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="archive" class="archive">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow eyebrow--dark"><span>My scripts</span></p>
+          <h2>All script offers</h2>
+        </div>
+        <p class="section-head__note">Newest first. Click a title to open my post on Reddit.</p>
+      </div>
+
+      <section class="toolbar" aria-label="Search and filter scripts">
+        <label class="search" for="searchInput">
+          <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg>
+          <span class="visually-hidden">Search scripts</span>
+          <input id="searchInput" type="search" placeholder="Search titles, tags, summaries, performers…" autocomplete="off" spellcheck="false">
+        </label>
+
+        <div class="toolbar__row">
+          <div class="segmented" id="genderFilters" role="group" aria-label="Filter by gender">
+            <button type="button" class="is-active" data-gender="all" aria-pressed="true">All <span class="count" data-count="all">67</span></button>
+            <button type="button" data-gender="F4M" aria-pressed="false">F4M <span class="count" data-count="F4M">62</span></button>
+            <button type="button" data-gender="FF4M" aria-pressed="false">FF4M <span class="count" data-count="FF4M">4</span></button>
+            <button type="button" data-gender="M4F" aria-pressed="false">M4F <span class="count" data-count="M4F">1</span></button>
+          </div>
+
+          <div class="segmented segmented--quiet" id="fillFilters" role="group" aria-label="Filter by fill status">
+            <button type="button" class="is-active" data-fill="all" aria-pressed="true">Any status</button>
+            <button type="button" data-fill="filled" aria-pressed="false">Has fills</button>
+            <button type="button" data-fill="unfilled" aria-pressed="false">Unfilled</button>
+          </div>
+
+          <label class="sort" for="sortSelect">
+            <span class="sort__label">Sort</span>
+            <select id="sortSelect">
+              <option value="newest">Newest first</option>
+              <option value="oldest">Oldest first</option>
+              <option value="fills">Most fills</option>
+              <option value="title">Title A–Z</option>
+            </select>
+          </label>
+        </div>
+      </section>
+
+      <div class="results-bar">
+        <p id="resultCount" class="results-bar__count" aria-live="polite">Showing all 67 scripts</p>
+        <button type="button" id="resetFilters" class="text-button" hidden>Reset filters</button>
+      </div>
+
+      <div class="table-wrap">
+        <table class="archive-table">
+          <caption class="visually-hidden">GoodBoyWriter script offers on r/GoneWildAudio, with gender, tags, summary and script fills</caption>
+          <colgroup>
+            <col class="col-title">
+            <col class="col-gender">
+            <col class="col-tags">
+            <col class="col-summary">
+            <col class="col-fills">
+          </colgroup>
+          <thead>
+            <tr>
+              <th scope="col">Script Title &amp; Link</th>
+              <th scope="col">Gender</th>
+              <th scope="col">Tags</th>
+              <th scope="col">Summary</th>
+              <th scope="col">Script Fills</th>
+            </tr>
+          </thead>
+          <tbody id="scriptRows">
+            <tr>
+              <td colspan="5" class="table-message">This archive needs JavaScript to show the script table. Turn JavaScript on and reload the page.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="legend">
+        <p><strong>Gender key:</strong> F4M = female speaker for a male listener · M4F = male speaker for a female listener · FF4M = two female speakers for a male listener.</p>
+        <p><strong>Tags &amp; content note:</strong> Tags are shown in square brackets, as in my post titles, and may name non-consent, incest, blackmail or other intense themes. The summaries come from my original posts, so they can be explicit. 18+ only.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__about">
+        <span class="brand__mark brand__mark--dark" aria-hidden="true">GBW</span>
+        <div>
+          <p class="site-footer__title">GoodBoyWriter</p>
+          <p class="site-footer__text">My scripts, all in one place. I write adult fiction for r/GoneWildAudio. Every title above links to my own post, and every fill links to the post where it was recorded.</p>
+        </div>
+      </div>
+      <div class="site-footer__col">
+        <p class="site-footer__heading">Find me</p>
+        <p class="site-footer__links">
+          <a href="https://www.reddit.com/user/GoodBoyWriter/submitted/" target="_blank" rel="noopener noreferrer">u/GoodBoyWriter ↗</a>
+          <a href="https://www.reddit.com/r/GoneWildAudio/" target="_blank" rel="noopener noreferrer">r/GoneWildAudio ↗</a>
+        </p>
+      </div>
+      <div class="site-footer__col">
+        <p class="site-footer__heading">Before you read</p>
+        <p class="site-footer__text">These are adult fiction scripts for adults. Every character is written as an adult. Check the tags before you open a post, and follow the rules and age limits of Reddit.</p>
+        <p class="site-footer__fine">18+</p>
+      </div>
+    </div>
+    <div class="container site-footer__bottom">
+      <span>GoodBoyWriter · Script archive</span>
+      <span>Last updated <span data-updated>20 December 2026</span></span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <span aria-hidden="true">↑</span>
+  </button>
+</body>
+</html>
